@@ -57,7 +57,7 @@ const parseStats = (statsText: string | null): ModelStats => {
   };
 };
 
-export function useWebLLM(modelId = DEFAULT_MODEL_ID) {
+export function useWebLLM(modelId: string = DEFAULT_MODEL_ID) {
   const engineRef = useRef<MLCEngineInterface | null>(null);
   const workerRef = useRef<Worker | null>(null);
   const loadedModelIdRef = useRef<string | null>(null);
